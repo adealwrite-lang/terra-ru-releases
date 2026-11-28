@@ -1,1 +1,18 @@
-{"addons":{"terra-ru-for-timo@local.terra-reader":{"updates":[]}}}
+{
+  "addons": {
+    "terra-ru-for-timo@local.terra-reader": {
+      "updates": [
+        {
+          "version": "0.10.0",
+          "update_link": "https://github.com/adealwrite-lang/terra-ru-releases/releases/download/v0.10.0/terra-ru-firefox.xpi",
+          "update_hash": "sha256:c6819c3f60a35a9d6c86e693f946663dc97e5be624ab73f2c8782344a79c837a",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
